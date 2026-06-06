@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+package-lock.json
+
+# local secrets / env
+.env
+.env.*
+
+# promptfoo local cache & db
+.promptfoo/
+
+# os cruft
+.DS_Store
